@@ -84,21 +84,20 @@ export function CyberSnake() {
 
     const interval = setInterval(() => {
       setSnake((prevSnake) => {
+        // Wrap around borders so snake returns from opposite side
         const head = {
-          x: prevSnake[0].x + dirRef.current.x,
-          y: prevSnake[0].y + dirRef.current.y,
+          x: (prevSnake[0].x + dirRef.current.x + CELL_COUNT) % CELL_COUNT,
+          y: (prevSnake[0].y + dirRef.current.y + CELL_COUNT) % CELL_COUNT,
         };
 
-        // Wall collision
-        if (head.x < 0 || head.x >= CELL_COUNT || head.y < 0 || head.y >= CELL_COUNT) {
-          setIsGameOver(true);
-          setIsRunning(false);
-          playGameOverSound();
-          return prevSnake;
-        }
+        // Self collision: only dies if snake bites itself
+        // (if no food is eaten, tail segment moves away this frame)
+        const willEatFood =
+          (head.x === food.x && head.y === food.y) ||
+          (bonusFood && head.x === bonusFood.x && head.y === bonusFood.y);
+        const bodyToCheck = willEatFood ? prevSnake : prevSnake.slice(0, -1);
 
-        // Self collision
-        if (prevSnake.some((seg) => seg.x === head.x && seg.y === head.y)) {
+        if (bodyToCheck.some((seg) => seg.x === head.x && seg.y === head.y)) {
           setIsGameOver(true);
           setIsRunning(false);
           playGameOverSound();
@@ -386,7 +385,7 @@ export function CyberSnake() {
           Scanline: {scanline ? "ON" : "OFF"}
         </button>
       </div>
-      <p className="mt-2 text-[11px] text-muted">Use [W A S D] or Arrow Keys • Space to Pause</p>
+      <p className="mt-2 text-[11px] text-muted">Use [W A S D] or Arrow Keys • Edges Wrap Around • Space to Pause</p>
     </div>
   );
 }

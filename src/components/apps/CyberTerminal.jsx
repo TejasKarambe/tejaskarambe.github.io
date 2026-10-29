@@ -13,11 +13,13 @@ export function CyberTerminal({ onSelectProject, onSelectTheme }) {
   const [input, setInput] = useState("");
   const [cmdIndex, setCmdIndex] = useState(-1);
   const [pastCommands, setPastCommands] = useState([]);
-  const bottomRef = useRef(null);
+  const consoleRef = useRef(null);
   const inputRef = useRef(null);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+    if (consoleRef.current) {
+      consoleRef.current.scrollTop = consoleRef.current.scrollHeight;
+    }
   }, [history]);
 
   const handleCommand = (cmdText) => {
@@ -237,6 +239,7 @@ ERP Systems Built: Examination, Library, Student/Staff, Recruitment ERP`,
 
       {/* Console output stream */}
       <div
+        ref={consoleRef}
         onClick={() => inputRef.current?.focus()}
         className="h-[300px] overflow-y-auto p-4 space-y-2 cursor-text"
       >
@@ -256,7 +259,6 @@ ERP Systems Built: Examination, Library, Student/Staff, Recruitment ERP`,
             </div>
           );
         })}
-        <div ref={bottomRef} />
       </div>
 
       {/* Suggested Quick Commands */}

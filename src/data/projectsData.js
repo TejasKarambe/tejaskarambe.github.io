@@ -17,7 +17,7 @@ export const projectsList = [
     ],
     techStack: ["Vite", "Dexie.js", "IndexedDB", "Service Workers", "PWA"],
     githubUrl: "https://github.com/TejasKarambe/TypingMaster",
-    demoUrl: "https://tejaskarambe.github.io/TypingMaster/",
+    demoUrl: "https://tejaskarambe.in/TypingMaster/",
   },
   {
     id: "career-pulse",
@@ -38,7 +38,7 @@ export const projectsList = [
     ],
     techStack: ["React", "Tailwind CSS", "GSAP", "Vite", "IndexedDB", "Browser Cookies"],
     githubUrl: "https://github.com/TejasKarambe/CareerPulse",
-    demoUrl: "https://tejaskarambe.github.io/CareerPulse/",
+    demoUrl: "https://tejaskarambe.in/CareerPulse/",
   },
   {
     id: "apex-finance",

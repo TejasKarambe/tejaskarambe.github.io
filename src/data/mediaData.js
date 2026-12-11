@@ -24,9 +24,7 @@ export const profileMedia = {
     caption: "Tejas Karambe · Pune, India",
   },
   resume: {
-    // Place your actual resume PDF at public/media/profile/Tejas_Karambe_Resume.pdf
-    // and set path to "/media/profile/Tejas_Karambe_Resume.pdf"
-    path: "",
+    path: "/media/profile/Tejas_Karambe_Resume.pdf",
     fileName: "Tejas_Karambe_Resume.pdf",
   },
 };
@@ -71,15 +69,90 @@ export const projectsMedia = {
     ],
   },
   "career-pulse": {
-    cover: null,
+    cover: "/media/projects/career-pulse/dashboard.png",
     gallery: [
-      // Add screenshots or videos in public/media/projects/career-pulse/
+      {
+        id: "career-pulse-dashboard",
+        src: "/media/projects/career-pulse/dashboard.png",
+        type: "image",
+        alt: "CareerPulse dashboard showing pipeline summary cards, conversion funnel chart, and upcoming interviews",
+        caption: "Dashboard with pipeline totals, conversion funnel chart, upcoming interviews, and recent activity.",
+      },
+      {
+        id: "career-pulse-board",
+        src: "/media/projects/career-pulse/applicationboard.png",
+        type: "image",
+        alt: "CareerPulse drag-and-drop Kanban application board across Applied, Screening, Interview, Offer, and Rejected stages",
+        caption: "Drag-and-drop Kanban pipeline for moving job applications across hiring stages.",
+      },
+      {
+        id: "career-pulse-calendar",
+        src: "/media/projects/career-pulse/calender.png",
+        type: "image",
+        alt: "CareerPulse monthly interview schedule calendar and logged interview commitments list",
+        caption: "Interview schedule calendar and chronological list of logged interview commitments.",
+      },
+      {
+        id: "career-pulse-analytics",
+        src: "/media/projects/career-pulse/analysis.png",
+        type: "image",
+        alt: "CareerPulse analytics view displaying work arrangement breakdown, applications timeline, and salary benchmark chart",
+        caption: "Analytics & conversion rates covering work arrangement split, monthly submissions, and salary ranges.",
+      },
+      {
+        id: "career-pulse-question-bank",
+        src: "/media/projects/career-pulse/questionbank.png",
+        type: "image",
+        alt: "CareerPulse interview question bank and personal response notes view",
+        caption: "Searchable interview question bank with personal talking points and response notes.",
+      },
     ],
   },
   "typing-master": {
-    cover: null,
+    cover: "/media/projects/typing-master/dashboard.png",
     gallery: [
-      // Add screenshots or videos in public/media/projects/typing-master/
+      {
+        id: "typing-master-dashboard",
+        src: "/media/projects/typing-master/dashboard.png",
+        type: "image",
+        alt: "Typing Master dashboard displaying daily goal progress, WPM, accuracy, streak metrics, and weekly activity",
+        caption: "Dashboard overview tracking daily practice goals, best/average WPM, accuracy, and weekly activity.",
+      },
+      {
+        id: "typing-master-test",
+        src: "/media/projects/typing-master/test.png",
+        type: "image",
+        alt: "Typing Master active typing test with live WPM, accuracy, progress indicators, and on-screen keyboard",
+        caption: "Timed typing test mode with real-time WPM, accuracy feedback, and interactive on-screen keyboard.",
+      },
+      {
+        id: "typing-master-result",
+        src: "/media/projects/typing-master/result.png",
+        type: "image",
+        alt: "Typing Master test results screen showing WPM timeline chart and most missed characters",
+        caption: "Post-test results summary with raw/net WPM, consistency, timeline graph, and missed character breakdown.",
+      },
+      {
+        id: "typing-master-lessons",
+        src: "/media/projects/typing-master/lessons.png",
+        type: "image",
+        alt: "Typing Master progressive curriculum listing home row fundamentals lessons",
+        caption: "Structured typing curriculum guiding users step by step from home row fundamentals.",
+      },
+      {
+        id: "typing-master-games",
+        src: "/media/projects/typing-master/games.png",
+        type: "image",
+        alt: "Typing Master Word Arcade screen featuring six single-player typing games",
+        caption: "Word Arcade with interactive typing games including Word Stream, Time Bomb Defusal, and Word Invaders.",
+      },
+      {
+        id: "typing-master-themes",
+        src: "/media/projects/typing-master/theme.png",
+        type: "image",
+        alt: "Typing Master theme selector showing Midnight, Graphite, Paper, Forest, Ocean, Sunset, Neon, Lavender, and Monochrome themes",
+        caption: "Built-in theme selector offering light and dark color schemes.",
+      },
     ],
   },
 };

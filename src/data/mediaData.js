@@ -55,17 +55,15 @@ export const experienceMedia = {
 
 export const projectsMedia = {
   "apex-finance": {
-    // Set cover to "/media/projects/apex-finance/cover.png" once added
-    cover: null,
+    cover: "/media/projects/apex-finance/cover.png",
     gallery: [
-      // Example:
-      // {
-      //   id: "apex-dashboard",
-      //   src: "/media/projects/apex-finance/dashboard.png",
-      //   type: "image",
-      //   alt: "ApexFinance dashboard overview",
-      //   caption: "Main account overview and monthly cash-flow breakdown.",
-      // },
+      {
+        id: "apex-dashboard",
+        src: "/media/projects/apex-finance/full_app_demo.mp4",
+        type: "video",
+        alt: "ApexFinance Full Application Demo",
+        caption: "Full Application walkthrough",
+      },
     ],
   },
   "career-pulse": {

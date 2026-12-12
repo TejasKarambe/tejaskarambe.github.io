@@ -14,13 +14,15 @@ export function ProjectsPage() {
   usePageMeta({
     title: "Projects",
     description:
-      "Selected frontend and personal learning projects by Tejas Karambe — ApexFinance, CareerPulse, and Typing Master with case studies, GitHub links, and live demos.",
+      "Selected frontend and personal learning projects by Tejas Karambe — TanStack Playground (In Development), ApexFinance, CareerPulse, and Typing Master with case studies, GitHub links, and live demos.",
     path: "/projects",
   });
 
   const filteredProjects = useMemo(() => {
     if (selectedCategory === "All") return projectsList;
-    return projectsList.filter((p) => p.filterGroup === selectedCategory);
+    return projectsList.filter(
+      (p) => p.filterGroup === selectedCategory || p.status === selectedCategory
+    );
   }, [selectedCategory]);
 
   return (
@@ -69,7 +71,7 @@ export function ProjectsPage() {
         {/* Project Grid */}
         <StaggerGroup
           key={selectedCategory}
-          className="grid gap-6 md:grid-cols-2 lg:grid-cols-3"
+          className="grid gap-6 md:grid-cols-2"
         >
           {filteredProjects.map((project) => (
             <StaggerItem key={project.id} className="flex">

@@ -1,11 +1,78 @@
 export const projectCategories = [
   "All",
+  "In Development",
   "Frontend",
   "Full-Stack Personal",
   "PWA",
 ];
 
 export const projectsList = [
+  {
+    id: "tanstack-playground",
+    slug: "tanstack-playground",
+    title: "TanStack Playground — Interactive Learning Platform",
+    shortTitle: "TanStack Playground",
+    category: "Full-Stack Personal Project",
+    filterGroup: "Full-Stack Personal",
+    status: "In Development",
+    concepts: [
+      "Interactive Code Sandbox",
+      "TanStack Ecosystem",
+      "In-Browser Execution",
+      "Dual-Pane IDE UI",
+      "JWT Authentication",
+    ],
+    summary:
+      "Interactive browser-based learning and code execution platform for mastering 13 TanStack libraries with a Monaco editor, live Sandpack sandboxes, and Spring Boot persistence.",
+    description:
+      "An actively developed full-stack educational platform built to explore the TanStack library ecosystem through real, editable, multi-file React and TypeScript sandboxes. Developers can experiment directly in an embedded Monaco editor, run code instantaneously inside an isolated CodeSandbox Sandpack preview, toggle network latency or HTTP error simulations, and optionally sign in to sync progress and bookmarks with a Spring Boot and PostgreSQL backend.",
+    problemStatement:
+      "Learning an interconnected ecosystem like TanStack from static documentation alone makes it difficult to see how caching, stale times, virtualization, routing loaders, and error retries behave across realistic multi-file applications.",
+    solution:
+      "Built an interactive dual-pane learning workspace pairing collapsible lesson theory, a multi-file Monaco TypeScript editor, and live client-side Sandpack execution with simulation controls, a Ctrl+K command palette, and optional JWT-authenticated persistence via Spring Boot and Neon PostgreSQL.",
+    highlights: [
+      "13 modular TanStack tracks covering Query, Table, Router, Form, Virtual, Start, DB, Store, Pacer, Devtools, Ranger, Hotkeys, and AI",
+      "Dual-pane workspace with collapsible theory panel, multi-file Monaco editor, and resizable split views",
+      "Isolated client-side Sandpack execution engine with live preview, built-in console stream, and auto-recompile",
+      "Interactive simulation controls for network delay, HTTP errors, retry counts, and cache invalidation",
+      "Global Ctrl+K / Cmd+K command palette across all libraries, 54 curriculum topics, and API symbols",
+      "Offline localStorage editing plus optional JWT-authenticated progress and bookmark sync",
+    ],
+    architecture: {
+      summary:
+        "React 19 + TypeScript SPA with in-browser Sandpack bundling paired with a Spring Boot 3.4.2 REST API and Neon Serverless PostgreSQL.",
+      layers: [
+        {
+          label: "Frontend & Learning Workspace",
+          detail:
+            "React 19, TypeScript 5, Vite 8, TanStack Router, TanStack Query, Tailwind CSS v4, and Radix UI.",
+        },
+        {
+          label: "Editor & Execution Engine",
+          detail:
+            "Monaco Editor (@monaco-editor/react) and CodeSandbox Sandpack for isolated in-browser TypeScript bundling.",
+        },
+        {
+          label: "Backend & Data (Personal Project)",
+          detail:
+            "Spring Boot 3.4.2 (Java 21), Spring Security stateless JWT, Flyway migrations, and Neon PostgreSQL 16.",
+        },
+      ],
+      note: "Currently in active development. Spring Boot is used in this personal learning project and is not part of my professional work experience.",
+    },
+    techStack: [
+      "React 19",
+      "TypeScript",
+      "TanStack Router",
+      "TanStack Query",
+      "Monaco Editor",
+      "Sandpack",
+      "Tailwind CSS v4",
+      "Spring Boot",
+      "PostgreSQL (Neon)",
+    ],
+    demoUrl: "https://tanstack-playground.vercel.app/dashboard",
+  },
   {
     id: "apex-finance",
     slug: "apex-finance",

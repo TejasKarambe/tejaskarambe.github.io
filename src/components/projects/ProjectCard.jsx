@@ -49,7 +49,15 @@ export function ProjectCard({ project }) {
       {/* Card Body */}
       <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
         <div>
-          <div className="eyebrow mb-1.5">{project.category}</div>
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <div className="eyebrow">{project.category}</div>
+            {project.status && (
+              <span className="inline-flex items-center gap-1.5 rounded-md border border-amber-500/30 bg-amber-500/10 px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                <span className="h-1.5 w-1.5 rounded-full bg-amber-500 dark:bg-amber-400" />
+                {project.status}
+              </span>
+            )}
+          </div>
           <h3 className="font-display text-lg font-semibold tracking-tight text-ink">
             <Link
               to={`/projects/${project.slug}`}

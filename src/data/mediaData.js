@@ -72,6 +72,32 @@ export const experienceMedia = {
 };
 
 export const projectsMedia = {
+  "tanstack-playground": {
+    cover: "/media/projects/tanstack-playground/dashboard.png",
+    gallery: [
+      {
+        id: "tanstack-playground-dashboard",
+        src: "/media/projects/tanstack-playground/dashboard.png",
+        type: "image",
+        alt: "TanStack Playground dashboard displaying 13 supported libraries, 54 curriculum topics, mastery progress bar, and sidebar navigation",
+        caption: "Platform dashboard showing mastery progress, supported TanStack libraries, and curriculum topic overview.",
+      },
+      {
+        id: "tanstack-playground-editor",
+        src: "/media/projects/tanstack-playground/editor.png",
+        type: "image",
+        alt: "TanStack Playground dual-pane workspace showing TanStack Virtual theory panel, Monaco TypeScript editor, and live 10,000-item Sandpack preview",
+        caption: "Interactive dual-pane learning workspace with collapsible theory panel, Monaco TypeScript editor, and live Sandpack preview.",
+      },
+      {
+        id: "tanstack-playground-libraries",
+        src: "/media/projects/tanstack-playground/libraries.png",
+        type: "image",
+        alt: "TanStack Query library track view listing package version, track progress, and structured topics with difficulty badges",
+        caption: "Library track overview for TanStack Query displaying version metadata, progress tracking, and topic breakdown.",
+      },
+    ],
+  },
   "apex-finance": {
     cover: "/media/projects/apex-finance/cover.png",
     gallery: [

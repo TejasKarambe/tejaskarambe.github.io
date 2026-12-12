@@ -134,7 +134,7 @@ export function HomePage() {
             </div>
           </Reveal>
 
-          <StaggerGroup className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <StaggerGroup className="grid gap-6 md:grid-cols-2">
             {projectsList.map((project) => (
               <StaggerItem key={project.id} className="flex">
                 <ProjectCard project={project} />

@@ -69,7 +69,15 @@ export function ProjectDetailPage() {
         {/* Hero Header */}
         <header className="border-b border-line pb-10 space-y-6">
           <div className="space-y-3 max-w-3xl">
-            <div className="eyebrow">{project.category}</div>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div className="eyebrow">{project.category}</div>
+              {project.status && (
+                <span className="inline-flex items-center gap-1.5 rounded-md border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 font-mono text-[11px] font-medium uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                  <span className="h-1.5 w-1.5 rounded-full bg-amber-500 dark:bg-amber-400" />
+                  {project.status}
+                </span>
+              )}
+            </div>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink">
               {project.title}
             </h1>

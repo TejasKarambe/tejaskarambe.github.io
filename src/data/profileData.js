@@ -30,8 +30,8 @@ export const profile = {
     },
     {
       label: "ERP Modules",
-      value: "4",
-      note: "Examination, Library, Student/Staff, Recruitment",
+      value: "5+",
+      note: "Examination, Library, Student/Staff Management, Accounts, Store, Admission, Recruitment, etc.",
     },
     {
       label: "Verified Skills",
@@ -119,10 +119,10 @@ export const experienceData = [
     type: "Full-Time",
     location: "Pune, India",
     summary:
-      "Leading frontend delivery across four production university ERP modules serving 10,000+ students, faculty, and administrative staff.",
+      "Managing end-to-end frontend delivery for entire production university ERP modules serving 10,000+ students, faculty, and administrative staff.",
     achievements: [
-      "Deliver frontend components and features for four production ERP modules — Examination, Library, Student/Staff, and Recruitment — used by 10,000+ students, faculty, and staff.",
-      "Work with product and backend teams to translate business rules into role-based interfaces for Admin, Teacher, and Staff users.",
+      "Own and manage frontend development for complete ERP modules — including Examination, Library, Student/Staff Management, Accounts, Store, Admission, and Recruitment — used by 10,000+ students, faculty, and staff.",
+      "Work with product and backend teams to translate business rules into role-based interfaces for Staff and Students.",
       "Independently deliver approximately 70–80% of assigned UI features, from requirements through deployment.",
       "Integrate REST APIs and manage asynchronous data with TanStack Query caching, keeping data tables with 10,000+ rows responsive.",
       "Build reusable React components with Material UI and React Hook Form for consistent forms, tables, and dashboards.",
@@ -149,12 +149,23 @@ export const experienceData = [
     type: "Internship",
     location: "Pune, India",
     summary:
-      "Built responsive ERP UI modules and collaborated in Agile sprints using Postman and Swagger/OpenAPI.",
+      "Worked with the same frontend ERP stack and Agile workflow as my full-time role, contributing scoped tasks such as individual module pages, forms, and validations.",
     achievements: [
-      "Built responsive UI modules for faculty workload allocation and attendance tracking, including form validation and real-time notifications.",
-      "Participated in Agile sprints, code reviews, and API testing/documentation using Postman and Swagger/OpenAPI.",
+      "Built individual pages within ERP modules, implementing forms and field-level validations using React, Material UI, and React Hook Form.",
+      "Integrated REST APIs using Swagger/OpenAPI documentation and TanStack Query while following the team's existing component structure.",
+      "Participated in Agile sprints, Git workflows, and code reviews before transitioning to managing full ERP modules.",
     ],
-    stack: ["React", "JavaScript ES6+", "Postman", "Swagger/OpenAPI", "Git"],
+    stack: [
+      "React.js",
+      "TypeScript",
+      "JavaScript",
+      "Material UI",
+      "React Hook Form",
+      "TanStack Query",
+      "REST APIs",
+      "Swagger/OpenAPI",
+      "Git",
+    ],
   },
 ];
 
@@ -179,7 +190,7 @@ export const codingProfiles = [
     username: "Tejaskarambe_tk",
     url: "https://www.hackerrank.com/profile/Tejaskarambe_tk",
     certifications: ["Java (Basic) — Verified", "SQL (Basic) — Verified"],
-    note: "Verified skill certificates currently displayed on public HackerRank profile.",
+    note: "Verified skill certificates and badges currently displayed on public HackerRank profile.",
   },
 ];
 

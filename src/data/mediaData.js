@@ -31,25 +31,43 @@ export const profileMedia = {
 
 export const experienceMedia = {
   "sdc-software-developer": [
-    // Example:
-    // {
-    //   id: "sdc-erp-overview",
-    //   src: "/media/experience/erp-dashboard.png",
-    //   type: "image",
-    //   alt: "Examination ERP module interface",
-    //   caption: "Role-based examination workflow built with React, MUI, and TanStack Query.",
-    // },
+    {
+      id: "sdc-dashboard-uis",
+      src: "/media/experience/DashboardUIs.mp4",
+      type: "video",
+      alt: "Video walkthrough of university ERP dashboards and module interfaces",
+      caption: "Walkthrough of production ERP dashboard interfaces built with React, Material UI, and TanStack Query.",
+    },
+    {
+      id: "sdc-staff-attendance",
+      src: "/media/experience/StaffAttendance.png",
+      type: "image",
+      alt: "Staff attendance dashboard showing date range filters, attendance summary metrics, working-hours trend, and attendance records table",
+      caption: "Staff attendance analytics and daily login/logout tracking view with date-range filters and charts.",
+    },
+    {
+      id: "sdc-recruitment-process",
+      src: "/media/experience/recruitmentprocess.png",
+      type: "image",
+      alt: "Recruitment requisition report displaying filterable register and 10-stage recruitment pipeline status tracker",
+      caption: "Recruitment Requisition Report with school/status filtering and multi-stage hiring workflow tracker.",
+    },
   ],
   "sdc-intern": [
-    // Example:
-    // {
-    //   id: "sdc-intern-attendance",
-    //   src: "/media/experience/attendance-module.mp4",
-    //   type: "video",
-    //   alt: "Attendance tracking module walkthrough",
-    //   caption: "Faculty workload and attendance UI demo.",
-    //   thumbnail: "/media/experience/attendance-poster.png",
-    // },
+    {
+      id: "sdc-intern-staff-enrollment",
+      src: "/media/experience/StaffEnrollementForm.png",
+      type: "image",
+      alt: "CampusERP Staff Enrollment form with staff search, official details, and basic identity fields",
+      caption: "Staff Enrollment module form with structured sections and field-level validations.",
+    },
+    {
+      id: "sdc-intern-swagger-ui",
+      src: "/media/experience/swaggerui.png",
+      type: "image",
+      alt: "Swagger OpenAPI documentation for Campus ERP REST API endpoints",
+      caption: "Swagger / OpenAPI specification used to inspect endpoints and integrate REST APIs during sprints.",
+    },
   ],
 };
 

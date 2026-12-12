@@ -7,6 +7,7 @@ import {
   MapPin,
   Briefcase,
   Code2,
+  BookOpen,
 } from "lucide-react";
 import {
   profile,
@@ -14,6 +15,7 @@ import {
   skillsData,
 } from "../data/profileData";
 import { projectsList } from "../data/projectsData";
+import { getPublishedPosts } from "../data/blogData";
 import { usePageMeta } from "../hooks/usePageMeta";
 import {
   PageTransition,
@@ -24,6 +26,7 @@ import {
 import { ProfilePortrait } from "../components/media/ProfilePortrait";
 import { ResumeButton } from "../components/common/ResumeButton";
 import { ProjectCard } from "../components/projects/ProjectCard";
+import { BlogCard } from "../components/blog/BlogCard";
 
 export function HomePage() {
   usePageMeta({
@@ -35,6 +38,7 @@ export function HomePage() {
   const hireHref = `mailto:${profile.email}?subject=${encodeURIComponent(
     profile.hireSubject
   )}`;
+  const latestPosts = getPublishedPosts().slice(0, 3);
 
   return (
     <PageTransition>
@@ -273,6 +277,59 @@ export function HomePage() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Writing / Blog Section */}
+      <section className="py-16 sm:py-20 border-b border-line">
+        <div className="container-editorial">
+          <Reveal>
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+              <div className="space-y-2">
+                <div className="eyebrow flex items-center gap-1.5">
+                  <BookOpen className="h-3.5 w-3.5" /> Writing
+                </div>
+                <h2 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-ink">
+                  Blog &amp; Engineering Notes
+                </h2>
+                <p className="text-sm sm:text-base text-secondary max-w-2xl">
+                  Personal notes on React, TypeScript, enterprise UI patterns, and ongoing backend learning.
+                </p>
+              </div>
+              <Link
+                to="/blog"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-ink hover:text-accent transition-colors shrink-0"
+              >
+                Visit Blog <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </Reveal>
+
+          {latestPosts.length > 0 ? (
+            <StaggerGroup className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {latestPosts.map((post) => (
+                <StaggerItem key={post.id || post.slug} className="flex">
+                  <BlogCard post={post} />
+                </StaggerItem>
+              ))}
+            </StaggerGroup>
+          ) : (
+            <Reveal>
+              <div className="editorial-card p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="space-y-1">
+                  <h3 className="font-display text-base font-semibold text-ink">
+                    Articles Coming Soon
+                  </h3>
+                  <p className="text-sm text-secondary">
+                    Personal write-ups on frontend architecture and project learnings will appear here as they are published.
+                  </p>
+                </div>
+                <Link to="/blog" className="btn-secondary shrink-0">
+                  Go to Blog <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </Reveal>
+          )}
         </div>
       </section>
 

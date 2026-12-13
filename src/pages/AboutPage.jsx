@@ -17,7 +17,6 @@ import {
 } from "../data/profileData";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { PageTransition, Reveal } from "../components/motion/MotionPrimitives";
-import { ProfilePortrait } from "../components/media/ProfilePortrait";
 
 export function AboutPage() {
   usePageMeta({
@@ -31,8 +30,8 @@ export function AboutPage() {
     <PageTransition>
       <div className="container-editorial py-12 sm:py-16 space-y-16">
         {/* Page Header + Introduction */}
-        <section className="grid gap-10 lg:grid-cols-12 lg:items-start border-b border-line pb-14">
-          <div className="lg:col-span-8 space-y-6">
+        <section className="border-b border-line pb-14">
+          <div className="max-w-3xl space-y-6">
             <div className="space-y-2">
               <div className="eyebrow">About</div>
               <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-ink">
@@ -56,9 +55,6 @@ export function AboutPage() {
             </div>
           </div>
 
-          <div className="lg:col-span-4 max-w-xs lg:max-w-none w-full">
-            <ProfilePortrait />
-          </div>
         </section>
 
         {/* Technical Interests & Learning Path */}

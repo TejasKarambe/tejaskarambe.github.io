@@ -23,7 +23,6 @@ import {
   StaggerGroup,
   StaggerItem,
 } from "../components/motion/MotionPrimitives";
-import { ProfilePortrait } from "../components/media/ProfilePortrait";
 import { ResumeButton } from "../components/common/ResumeButton";
 import { ProjectCard } from "../components/projects/ProjectCard";
 import { BlogCard } from "../components/blog/BlogCard";
@@ -45,9 +44,8 @@ export function HomePage() {
       {/* Hero Section */}
       <section className="border-b border-line">
         <div className="container-editorial py-14 sm:py-20 lg:py-24">
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             {/* Hero Copy */}
-            <div className="lg:col-span-7 xl:col-span-8 space-y-6">
+            <div className="max-w-3xl space-y-6">
               <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-secondary">
                 <span className="inline-flex items-center gap-2 font-medium text-ink">
                   <span className="h-2 w-2 rounded-full bg-emerald-600 dark:bg-emerald-400" />
@@ -86,11 +84,6 @@ export function HomePage() {
               </div>
             </div>
 
-            {/* Hero Portrait Placeholder */}
-            <div className="lg:col-span-5 xl:col-span-4 max-w-sm lg:max-w-none mx-auto w-full">
-              <ProfilePortrait />
-            </div>
-          </div>
 
           {/* Factual Stats Bar */}
           <div className="mt-14 pt-10 border-t border-line grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">

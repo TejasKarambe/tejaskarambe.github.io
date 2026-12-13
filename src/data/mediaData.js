@@ -17,12 +17,6 @@
  */
 
 export const profileMedia = {
-  portrait: {
-    // Set src to "/media/profile/portrait.jpg" once you add your photo to public/media/profile/
-    src: "",
-    alt: "Tejas Karambe — Software Engineer (Frontend)",
-    caption: "Tejas Karambe · Pune, India",
-  },
   resume: {
     path: "/media/profile/Tejas_Karambe_Resume.pdf",
     fileName: "Tejas_Karambe_Resume.pdf",
